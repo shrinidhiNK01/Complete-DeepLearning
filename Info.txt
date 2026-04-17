@@ -1,0 +1,8 @@
+ANN:- Simple
+CNN:- Convolutional Neural Network(Works on Image)
+RNN:- Speech/Text data
+GAN:- Create anything(Text and Images)
+
+NN replicates Human Nervous System
+
+Perceptron is an Algorithm for supervised ML, Its a Mathematical Model
