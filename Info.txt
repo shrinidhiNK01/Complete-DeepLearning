@@ -5,4 +5,20 @@ GAN:- Create anything(Text and Images)
 
 NN replicates Human Nervous System
 
-Perceptron is an Algorithm for supervised ML, Its a Mathematical Model
+Perceptron is an Algorithm for supervised ML, Its a Mathematical Model/Function
+
+      1  \
+          \b
+           \
+            \
+       w1        ___             ___
+ x1 ----------- | S |---------->| f |-----------> y
+                |___|     z     |___|
+            /            Activation Function
+           /
+          /w2
+         /
+       x2
+
+Operation above:- (z = w1x1 + w2x2 +b )
+Activation Function:- Brings the given z into a given range(-1,1 )/anything
