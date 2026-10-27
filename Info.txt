@@ -22,3 +22,241 @@ Perceptron is an Algorithm for supervised ML, Its a Mathematical Model/Function
 
 Operation above:- (z = w1x1 + w2x2 +b )
 Activation Function:- Brings the given z into a given range(-1,1 )/anything
+
+Apps:-
+==========
+1)Speech Recognition
+2)Understanding Natural Human Language
+3)Image Recognition
+
+AI>ML>DL>GenAI+LLM
+ML:- learn without explicitly programmed
+
+
+
+
+
+
+
+
+
+
+
+keras:-deep learning's high level api, Build deep neural networks(layers) easily
+torch:-facebook's deep learning framework
+Tensorflow:-Multidimensional arrays(for tensor operations)
+numpy:- for arrays
+scikit-learn:- machine learning library(tools for ML)
+matplotlb:- data visualization
+seaborn:- advanced data visualization
+pandas:- data manipulation and analysis
+
+RELU:- 
+====================
+Rectified Linear Unit( most used activation function),non linear function, if o/p less than 0 then make it 0 else keep as it is
+solves vanishing gradient problem
+computes faster than sigmoid and tanh, avoids saturation
+f(x)=max(0,x)
+
+Sigmoid:- Used in older models, outputs 0 to 1
+Softmax:- used in output layer for multi-class classification
+Tanh:- Hyperbolic Tangent
+Leaky ReLU:- Used in RNN :-small slope for negative values
+Parametric RELU:- small learnable slope for negative values
+ELU:- Exponential Linear Unit:- Better than ReLU, avoids dying ReLU problem
+
+
+
+Loss Function:- Measures the error between predicted and actual output
+
+
+Deep Learning:-
+========================
+ML = Traditional , Computers to recognoise patterns in data 
+DL = a ML technique that learns features and tasks directly from data and Inputs are run through Neural Networks that have hidden layers 
+In DL features can be learnt just from raw data 
+
+DL Famous:-
+===============
+1)Data is prevelent 
+2)Improved Hardware Architecture 
+3)New Software Architectures like Pytorch and Tensorflow and all 
+
+Neural Network:-
+====================
+take data as input -> train themselves to Understand the patterns int the data -> output usefull predictions 
+
+Learning Process:-
+=========================
+1)Forword Propogation - weights, bias(allows shifting of sigma to tje right or left)
+2)Back Propogation - due to this neural networks learn things on its own , it gives right or wrong, correct it. Loss functions help quantify the deviation from the expected output 
+
+use a loss function
+go backwards and adjust initial weights and biasis 
+values adjusted to better fit prediction model 
+
+Learning Algorithms :-
+======================
+Initialize paramters with random values 
+feed input data to network 
+compare predicted value with the expected calue and calculate loss 
+performs backpropogation to propogate this loss back through the network 
+update parameters based on the loss 
+iterate previous steps till loss is minimized 
+
+1)Activation Functions:- Introduce non linearity in the network 
+                         decide whether a neuron can contribute to the next layer 
+                         a) Step Function:-
+                         =====================
+                            If value > 0  ---------------> Activate 
+
+                            else ---------------------> Do not activate
+
+                                    O is the "threshold"
+
+                            IT DOESNT MODEL EVERY SITUATION
+                         b)Linear Function:-
+                         =======================
+                         c)Sigmoid function:-1/(1+e^-x) ,Non Linear, Outputs analog activation ,smooth gradient,output will be in the range 0 to 1 compared to the -infinty to +infinity
+                         *It gives rise to vanishing gradient problem , if input is given large or small , it squish it to(0 and 1)and gradient of the function becomes really small , this is huge problem 
+                         =========================
+                         d)Tanh Function:-
+                         ================
+                         tanh(x)=2sigmoid(2x)-1 ,Non-Linear , Derivative steeper than sigmoid ,and it also has vanishing gradient problem 
+
+                         e)RELU(Rectified Linear unit):-
+                         ==========================================
+                         r(Z)=max(0,z) , non linear in nature , combinations of relu is also non ,Sparse Activations
+                         it has gradient =0 , that make dying relu problem
+
+                         f)Leaky ReLU Function:-
+                         =============================
+                         main idea is , gradient should not be zero,   
+
+eg:- Binary Classification  Problems:- Sigmoid 
+     Unsure about problem:- ReLU 
+
+
+2)Loss Function:- 
+==========================
+quantify the deviation of the predicted output by the neural network to the expected output 
+                 eg:- Regression:- Squared error , Huber Loss 
+                      Binary Classification:- Binary cross entropy , Hinge loss 
+                      Multi class classification:- Multi class entropy , kullback divergence 
+
+3)Optimizers:-
+================
+during training , we adjust the parameters to minimize the loss function and make our model as optimized as possible 
+Tie togather the loss function and model parameters by updating the netwok based on the output of the loss function 
+loss functions guide optimizers 
+
+
+Gradient descent:-
+====================
+Iterative Algorithm that starts off at a random point on the loss function and travels down its slope in steps until it reaches the lowest point
+(minimum) of the function
+Most popular optimizer 
+fast,robust,flexible 
+. Calculate what a small change in each individual weight
+would do to the loss function
+
+. Adjust each parameter based on its gradient (i.e. take a
+small step in the determined direction)
+
+. Repeat steps 1 and 2 until the loss function is as low as
+possible
+
+The Gradient of a Function is the vector of partial
+derivatives with respect to all independent variables
+
+d(f(x,y)) = (df/dx(x,y),df/dy(x,y))
+
+gradient descent then repeats this process ,edging closer to the minimum 
+In gradient descent, we ideally want to find the global minimum of the loss function 
+
+To avoid getting stuck in a local minima,
+we use the proper Learning Rate
+
+Learning Rate
+
+. Usually a small number, like .001, that are
+multiplied to scale the gradients
+
+ensures that any changes made to the weights are quite small 
+We don't want a large learning rate, where the
+algorithm will overshoot the global minimum
+
+Similarly, we don't want one too small, where
+the algorithm will take forever to converge to the
+global minimum
+
+Stochastic Gradient Descent:-
+========================================
+
+. Like Gradient Descent, except uses a subset
+of training examples rather than the entire lot
+
+. SGD is an implementation of Gradient
+Descent that uses batches on each pass
+
+. Uses momentum to accumulate gradients
+
+. Less intensive computationally
+
+Backpropogation is the gradient descent implemented on a network 
+
+
+Adagrad:-
+=================
+. Adapts Learning Rate to individual features
+
+. Some weights will have different learning rates
+
+. Ideal for sparse datasets with many input examples
+missing
+
+. Learning rate tends to get small with time
+
+RMSprop:-
+=========================
+
+· Specialized version of Adagrad
+. Accumulates Gradients in a fixed window
+. Similar to Adaprop
+
+Adam:-
+==================
+. Stands for Adaptive Moment Estimation
+
+. Uses the concept of momentum
+
+. Pretty Widespread today
+
+Closing Thoughts:-
+===========================
+
+. It's easy to get lost with so many optimizers
+
+. All have the same goal: Minimizing that loss function
+
+. Trial & Error will get you there!
+
+What are Model Parameters:-
+=================================
+
+Variables internal to the neural network.
+Value can be estimated right from the data
+
+Model Parameters
+
+. Required by the model to make predictions
+
+. Values define the skill of the model
+
+. Estimated directly from data
+
+. Not set manually
+
+. Saved as part of the learned model
+
+· Examples: Weights, Biases
